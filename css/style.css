@@ -1,0 +1,429 @@
+@font-face {
+    font-family: mar;
+    src: url(../fonts/MontserratAlternates-Regular.ttf);
+}
+@font-face {
+    font-family: mr;
+    src: url(../fonts/Montserrat-Regular.ttf);
+}
+@font-face {
+    font-family: ml;
+    src: url(../fonts/Montserrat-Light.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: mar;
+}
+a {
+    color: black;
+}
+.boxh {
+    margin: 0 auto;
+    width: 1720px;
+}
+.box {
+    margin: 0 auto;
+    width: 1552px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 130px 0;
+}
+.iconss {
+    display: flex;
+    gap: 40px;
+}
+.desktop-nav {
+    display: flex;
+    gap: 40px;
+}
+.desktop-nav a {
+    font-family: mr;
+    font-size: 18px;
+    color: black;
+}
+#burger-menu {
+    display: none;
+}
+.burger-icon, .mobile-menu {
+    display: none;
+}
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 222px;
+    gap: 80px;
+}
+.product-image {
+    max-width: 600px;
+    width: 100%;
+}
+.text_card {
+    flex: 1;
+}
+.card h1 {
+    font-size: 40px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 11px 135px;
+    font-weight: normal;
+    text-align: center;
+    white-space: nowrap;
+}
+.card h2 {
+    font-size: 48px;
+    padding: 0 0 55px 0;
+    font-weight: 300;
+}
+.card h3 {
+    font-size: 42px;
+    text-decoration: line-through;
+}
+.card h4 {
+    font-size: 44px;
+    color: red;
+    margin-left: 20px;
+}
+.card p {
+    font-family: ml;
+    font-size: 30px;
+    padding: 0 0 40px 0;
+    line-height: 1.4;
+}
+.price_otziv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0 40px 0;
+}
+.price {
+    display: flex;
+    align-items: center;
+}
+section {
+    background-color: #EDEDED;
+    padding: 100px 0 188px;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin: 0 auto;
+}
+footer p {
+    font-size: 28px;
+    margin: 10px 0;
+}
+footer h2 {
+    font-size: 40px;
+    margin: 18px 0;
+}
+.footer-link {
+    font-size: 28px;
+    margin: 10px 0;
+    display: block;
+    color: black;
+    cursor: pointer;
+}
+footer a {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: black;
+    display: block;
+}
+@media screen and (max-width: 768px) {
+    .boxh {
+        width: 95%;
+    }
+    .box {
+        width: 95%;
+    }
+    header {
+        padding: 20px 0 40px 0;
+        position: relative;
+        justify-content: space-between;
+    }
+    .desktop-nav {
+        display: none;
+    }
+    .burger-icon {
+        display: block;
+        cursor: pointer;
+        width: 32px;
+        height: 32px;
+        text-align: center;
+        line-height: 32px;
+        z-index: 100;
+    }
+    .burger-icon::before {
+        content: '☰';
+        font-size: 32px;
+        line-height: 1;
+        display: block;
+    }
+    #burger-menu:checked ~ header .burger-icon::before {
+        content: '✕';
+    }
+    #burger-menu:checked ~ .mobile-menu {
+        display: block;
+    }
+    .mobile-menu {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.95);
+        backdrop-filter: blur(5px);
+        z-index: 90;
+        padding-top: 80px;
+    }
+    .mobile-menu nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .mobile-menu nav a {
+        color: white;
+        font-size: 24px;
+        font-family: mr;
+        padding: 10px 20px;
+        width: 100%;
+        text-align: center;
+    }
+    .mobile-icons {
+        display: flex;
+        gap: 40px;
+        margin-top: 30px;
+        justify-content: center;
+    }
+    .mobile-icons img {
+        width: 32px;
+        height: 32px;
+        filter: brightness(0) invert(1);
+    }
+    .iconss {
+        gap: 20px;
+    }
+    .iconss img {
+        width: 28px;
+        height: 28px;
+    }
+    .card {
+        flex-direction: column;
+        gap: 50px;
+        margin-bottom: 60px;
+    }
+    .product-image {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    .text_card {
+        width: 100%;
+    }
+    .card h2 {
+        font-size: 36px;
+        padding: 0 0 30px 0;
+        text-align: left;
+    }
+    .card p {
+        font-size: 20px;
+        padding: 0 0 30px 0;
+        text-align: left;
+    }
+    .price_otziv {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 0 0 30px 0;
+    }
+    .card h3 {
+        font-size: 32px;
+    }
+    .card h4 {
+        font-size: 34px;
+        margin-left: 15px;
+    }
+    .card h1 {
+        font-size: 28px;
+        padding: 15px 30px;
+        white-space: normal;
+        width: fit-content;
+        margin: 0;
+    }
+    section {
+        padding: 60px 0 100px;
+    }
+    footer {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .s1 {
+        width: calc(50% - 15px);
+    }
+    .s1:last-child {
+        width: 100%;
+        text-align: center;
+    }
+    footer p, footer a, .footer-link {
+        font-size: 20px;
+    }
+    footer h2 {
+        font-size: 28px;
+    }
+}
+@media (max-width: 520px) {
+    .boxh {
+        width: 92%;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    header {
+        padding: 15px 0 30px 0;
+    }
+    .burger-icon {
+        display: block;
+        cursor: pointer;
+        z-index: 100;
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 32px;
+        height: 32px;
+        text-align: center;
+        line-height: 32px;
+    }
+    .burger-icon::before {
+        content: '☰';
+        font-size: 32px;
+        line-height: 1;
+        display: block;
+    }
+    #burger-menu:checked ~ header .burger-icon::before {
+        content: '✕';
+    }
+    header a {
+        margin: 0 auto;
+        display: block;
+    }
+    header a img {
+        height: 32px;
+        width: auto;
+        display: block;
+    }
+    .iconss {
+        display: none;
+    }
+    #burger-menu:checked ~ .mobile-menu {
+        display: block;
+    }
+    .mobile-menu {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.95);
+        backdrop-filter: blur(5px);
+        z-index: 90;
+        padding-top: 80px;
+    }
+    .mobile-menu nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .mobile-menu nav a {
+        color: white;
+        font-size: 24px;
+        font-family: mr;
+        padding: 10px 20px;
+        width: 100%;
+        text-align: center;
+    }
+    .mobile-icons {
+        display: flex;
+        gap: 40px;
+        margin-top: 30px;
+        justify-content: center;
+    }
+    .mobile-icons img {
+        width: 32px;
+        height: 32px;
+        filter: brightness(0) invert(1);
+    }
+    .card {
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+    .product-image {
+        max-width: 100%;
+    }
+    .card h2 {
+        font-size: 24px;
+        padding: 0 0 15px 0;
+    }
+    .card p {
+        font-size: 16px;
+        padding: 0 0 20px 0;
+    }
+    .price_otziv {
+        padding: 0 0 20px 0;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .card h3 {
+        font-size: 20px;
+    }
+    .card h4 {
+        font-size: 22px;
+        margin-left: 8px;
+    }
+    .price_otziv img {
+        width: 80px;
+    }
+    .card h1 {
+        font-size: 18px;
+        padding: 12px 20px;
+        width: 100%;
+    }
+    section {
+        padding: 40px 0 60px;
+    }
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+    .s1 {
+        width: 100%;
+        text-align: center;
+    }
+    .s1 img {
+        width: 100px;
+        margin-bottom: 15px;
+    }
+    footer p, footer a, .footer-link {
+        font-size: 16px;
+        margin: 5px 0;
+    }
+    footer h2 {
+        font-size: 22px;
+        margin: 10px 0 5px;
+    }
+}

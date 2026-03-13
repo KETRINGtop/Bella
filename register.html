@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="css/style_register.css">
+</head>
+
+<body>
+    <!-- Чекбокс для бургера -->
+    <input type="checkbox" id="burger-menu">
+    
+    <header class="boxh">
+        <!-- Бургер-иконка -->
+        <label for="burger-menu" class="burger-icon"></label>
+        
+        <a href="index.html">
+            <img src="images/logo.svg" alt="Bella">
+        </a>
+        
+        <!-- Десктопная навигация -->
+        <nav class="desktop-nav">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="index.html#o_nas">О нас</a>
+            <a href="index.html#part">Партнеры</a>
+        </nav>
+        
+        <div class="iconss">
+            <img src="images/lupa.svg" alt="Поиск">
+            <img src="images/korzina.svg" alt="Корзина">
+            <a href="login.html"><img src="images/people.svg" alt="Профиль"></a>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu">
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="index.html#o_nas">О нас</a>
+            <a href="index.html#part">Партнеры</a>
+            <div class="mobile-icons">
+                <img src="images/lupa.svg" alt="Поиск">
+                <img src="images/korzina.svg" alt="Корзина">
+                <a href="login.html"><img src="images/people.svg" alt="Профиль"></a>
+            </div>
+        </nav>
+    </div>
+
+    <div class="reg box">
+        <h1>Регистрация</h1>
+        
+        <div class="input-wrapper">
+            <input type="text" placeholder="Имя и фамилия*" class="input-like-p">
+        </div>
+        
+        <div class="d">
+            <div class="v">
+                <div class="input-wrapper">
+                    <input type="tel" placeholder="Телефон*" class="input-like-p">
+                </div>
+            </div>
+            <div class="n">
+                <div class="input-wrapper">
+                    <input type="email" placeholder="Почта*" class="input-like-p">
+                </div>
+            </div>
+        </div>
+        
+        <div class="input-wrapper">
+            <input type="text" placeholder="Дата рождения*" class="input-like-p">
+        </div>
+        
+        <div class="str">
+            <input type="checkbox" class="custom-checkbox" id="agree1">
+            <label for="agree1" class="checkbox-label">
+                <h5><span class="gray">Я принимаю</span> пользовательское соглашение</h5>
+            </label>
+        </div>
+        
+        <div class="str">
+            <input type="checkbox" class="custom-checkbox" id="agree2">
+            <label for="agree2" class="checkbox-label">
+                <h5><span class="gray">Даю</span> согласие <span class="gray">на получение информации и рекламных рассылок</span></h5>
+            </label>
+        </div>
+    </div>
+
+    <div class="hhh box">
+        <a href="index.html" class="register-btn">Зарегистрироваться</a>
+    </div>
+
+    <!-- Футер -->
+    <section>
+        <footer class="box">
+            <div class="s1">
+                <img src="images/podval.svg" alt="">
+                <a href="index.html" class="footer-link">Главная</a>
+                <a href="catalog.html" class="footer-link">Каталог</a>
+                <a href="index.html#o_nas" class="footer-link">О нас</a>
+                <a href="index.html#part" class="footer-link">Партнеры</a>
+            </div>
+
+            <div class="s1">
+                <h2>Контакты</h2>
+                <a href="tel:+79172281234">+7 (917) 228-12-34</a>
+                <a href="mailto:info@mail.ru">info@mail.ru</a>
+                <p>РТ, г. Казань, ул. Вахитово</p>
+            </div>
+
+            <div class="s1">
+                <h2>Мы в соц сетях</h2>
+                <p style="cursor: pointer;">ТикТок</p>
+                <p style="cursor: pointer;">Вконтакте</p>
+                <p style="cursor: pointer;">Телеграм</p>
+            </div>
+        </footer>
+    </section>
+</body>
+
+</html>

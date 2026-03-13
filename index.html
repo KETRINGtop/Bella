@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Bella</title>
+    <link rel="stylesheet" href="css/style_index.css">
+</head>
+
+<body>
+    <!-- Чекбокс для управления бургером -->
+    <input type="checkbox" id="burger-menu">
+    
+    <div class="banner">
+        <header class="boxh">
+            <!-- Бургер-иконка (появляется на мобильных) -->
+            <label for="burger-menu" class="burger-icon"></label>
+            
+            <!-- Логотип -->
+            <img src="images/logo.svg" alt="Bella">
+            
+            <!-- Десктопная навигация (для экранов больше 520px) -->
+            <nav class="desktop-nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="#o_nas">О нас</a>
+                <a href="#part">Партнеры</a>
+            </nav>
+            
+            <!-- Иконки поиска, корзины, профиля -->
+            <div class="iconss">
+                <img src="images/lupa.svg" alt="Поиск">
+                <div class="K"><img src="images/korzina.svg" alt="Корзина"></div>
+                <a href="login.html"><img src="images/people.svg" alt="Профиль"></a>
+            </div>
+        </header>
+
+        <!-- Мобильное меню (бургер) -->
+        <div class="mobile-menu">
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="#o_nas">О нас</a>
+                <a href="#part">Партнеры</a>
+                <div class="mobile-icons">
+                    <img src="images/lupa.svg" alt="Поиск">
+                    <img src="images/korzina.svg" alt="Корзина">
+                    <a href="login.html"><img src="images/people.svg" alt="Профиль"></a>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Кнопка "Вся коллекция" -->
+        <div class="knopka"><a href="catalog.html">Вся коллекция</a></div>
+    </div>
+
+    <!-- Блок с преимуществами (доставка, примерка, оплата) -->
+    <div class="dop box" id="o_nas">
+        <div class="dop1">
+            <img src="images/index/dostavka.svg" alt="">
+            <p>Быстрая доставка</p>
+        </div>
+
+        <div class="dop1">
+            <img src="images/index/primerka.svg" alt="">
+            <p>Примерка перед покупкой</p>
+        </div>
+
+        <div class="dop1">
+            <img src="images/index/oplata.svg" alt="">
+            <p>Удобные способы оплаты</p>
+        </div>
+    </div>
+
+    <!-- Популярные товары -->
+    <div class="pop" id="katalog">
+        <div class="verh">
+            <div class="popy">
+                <p>Популярное</p>
+            </div>
+            <div class="perehod">
+                <a href="catalog.html">
+                    <p>Перейти в каталог →</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="niz">
+            <a href="card.html">
+                <div class="cart">
+                    <img src="images/index/img1.svg" alt="">
+                    <div class="price">
+                        <h3>999</h3>
+                        <h4>299 ₽</h4>
+                    </div>
+                    <p>Lili</p>
+                    <p>Колье с подвеской</p>
+                </div>
+            </a>
+            
+            <div class="cart">
+                <img src="images/index/img2.svg" alt="">
+                <div class="price">
+                    <h3>999</h3>
+                    <h4>299 ₽</h4>
+                </div>
+                <p>Nike</p>
+                <p>Кроссовки</p>
+            </div>
+
+            <div class="cart">
+                <img src="images/index/img3.svg" alt="">
+                <div class="price">
+                    <h3>999</h3>
+                    <h4>299 ₽</h4>
+                </div>
+                <p>Volkl</p>
+                <p>Комбинизон</p>
+            </div>
+
+            <div class="cart">
+                <img src="images/index/img4.svg" alt="">
+                <div class="price">
+                    <h3>999</h3>
+                    <h4>299 ₽</h4>
+                </div>
+                <p>SELA</p>
+                <p>Футболка</p>
+            </div>
+
+            <div class="cart">
+                <img src="images/index/img5.svg" alt="">
+                <div class="price">
+                    <h3>999</h3>
+                    <h4>299 ₽</h4>
+                </div>
+                <p>Lili</p>
+                <p>Кольцо</p>
+            </div>
+
+            <div class="cart">
+                <img src="images/index/img6.svg" alt="">
+                <div class="price">
+                    <h3>999</h3>
+                    <h4>299 ₽</h4>
+                </div>
+                <p>Lili</p>
+                <p>Цепочка</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Партнеры -->
+    <div class="partneri" id="part">
+        <img src="images/index/partner1.svg" alt="">
+        <img src="images/index/partner2.svg" alt="">
+        <img src="images/index/partner3.svg" alt="">
+        <img src="images/index/partner4.svg" alt="">
+        <img src="images/index/partner5.svg" alt="">
+    </div>
+
+    <!-- Футер -->
+    <section>
+        <footer class="box">
+            <div class="s1">
+                <img src="images/podval.svg" alt="">
+                <a href="index.html" class="footer-link">Главная</a>
+                <a href="catalog.html" class="footer-link">Каталог</a>
+                <a href="index.html#o_nas" class="footer-link">О нас</a>
+                <a href="index.html#part" class="footer-link">Партнеры</a>
+            </div>
+
+            <div class="s1">
+                <h2>Контакты</h2>
+                <a href="tel:+79172281234">+7 (917) 228-12-34</a>
+                <a href="mailto:info@mail.ru">info@mail.ru</a>
+                <p>РТ, г. Казань, ул. Вахитово</p>
+            </div>
+
+            <div class="s1">
+                <h2>Мы в соц сетях</h2>
+                <p style="cursor: pointer;">ТикТок</p>
+                <p style="cursor: pointer;">Вконтакте</p>
+                <p style="cursor: pointer;">Телеграм</p>
+            </div>
+        </footer>
+    </section>
+</body>
+
+</html>
